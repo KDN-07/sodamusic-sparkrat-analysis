@@ -39,7 +39,7 @@ python3 scripts/validate_iocs.py --export-defanged
 
 
 
-## Sample Output
+### Sample Output
 
 ### `parse_ws_c2.py`
 
