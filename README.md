@@ -85,6 +85,7 @@ By tracing the staging routine and reviewing the extracted loader (`Y2Tg2jr0.exe
 > **Watch out for auto-tags:** MalwareBazaar and LGSRC tag this hash as *SilverFox* / *ValleyRAT*, which is easy to take at face value. After extracting `Y2Tg2jr0.exe` and inspecting the WebSocket handshake (`Go-http-client/1.1`, `UUID`, `Key`, `/ws`), the C2 client clearly matches a **Go SparkRAT fork**, not classic C++ ValleyRAT. Always verify feed labels against the binary and wire protocol.
 
 ---
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dc6f9b7e-2f9d-4898-b1fd-9148c2c935f7" />
 
 ## 2. Sample & Static Details
 
