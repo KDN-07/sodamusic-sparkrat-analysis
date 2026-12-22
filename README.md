@@ -519,15 +519,6 @@ alert ip any any -> [45.150.167.131,45.150.167.82] 443 (msg:"MALWARE Connection 
 
 ---
 
-## 12. Tags & GitHub Topics
-
-`#ThreatIntelligence` `#MalwareAnalysis` `#OSINT` `#IOC` `#SparkRAT` `#SilverFox` `#ValleyRAT` `#DFIR` `#ThreatHunting` `#DetectionEngineering` `#Sigma` `#YARA` `#Suricata` `#GoMalware` `#WebSocketC2`
-
-**GitHub Topics (`About → Topics`):**
-```text
-threat-intelligence malware-analysis osint ioc sparkrat silverfox dfir threat-hunting detection-engineering sigma-rules yara-rules suricata windows-malware golang-malware c2-analysis incident-response
-```
-
 ---
 
 <div align="center">
