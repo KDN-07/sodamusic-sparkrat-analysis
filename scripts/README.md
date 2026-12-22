@@ -34,12 +34,9 @@ python3 scripts/hunt_cluster_patterns.py --domain bn.ijnuesd.com --domain nh.nbu
 
 # Validate and export defanged IOCs as CSV
 python3 scripts/validate_iocs.py --export-defanged
+```
 
-
-
-
-
-### Sample Output
+## Sample Output
 
 ### `parse_ws_c2.py`
 
@@ -76,3 +73,5 @@ domain,bn[.]ijnuesd[.]com,Active WebSocket C2
 ipv4,45.150.167[.]131,AS201106 C2
 ja3,35ffbe2daba5f224631a493c243351ec,Go WebSocket client
 ```
+
+*KDN-07 | Analysis. Reverse Engineering. Research.*
