@@ -96,7 +96,7 @@ finding came from.
 | Layer | Tools / Sources | What Was Done |
 |---|---|---|
 | **Static Analysis** | `PE-bear`, `Detect It Easy`, `strings`, `YARA`, custom Python | PE header/overlay inspection, resource carving, version metadata and AppId comparison against `winget-pkgs`, Imphash/TLSH checks |
-| **Dynamic Analysis** | Isolated sandbox (Hybrid Analysis / Falcon Sandbox), `Procmon`, `Process Hacker` | Process tree, file drops in `C:\Drivers\`, mutex/registry artifacts, firewall `netsh` modifications |
+| **Dynamic Analysis** | Isolated sandbox (Hybrid Analysis / Falcon Sandbox), `Procmon`, `Process Hacker` `x64dbg` `IDA`| Process tree, file drops in `C:\Drivers\`, mutex/registry artifacts, firewall `netsh` modifications |
 | **Network / TLS** | TLS/WebSocket capture review, JA3, DoH query logs | Signed WebSocket upgrade (`/ws`), header validation (`X-Auth-Ver`, `X-Ts`, `X-Nonce`, `X-Sign`), DoH MX lookup and CNAME pivot |
 | **OSINT Pivoting** | Passive DNS, MalwareBazaar, CyberFortress, public SparkRAT write-ups | Cluster mapping on `AS201106`, sample overlap and naming pattern analysis |
 | **Detection Engineering** | Sigma, YARA, Suricata | Rule authoring from extracted artifacts, mutexes and C2 handshake characteristics |
