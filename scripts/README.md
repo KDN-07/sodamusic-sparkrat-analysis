@@ -1,4 +1,3 @@
-
 # 🛠️ Analysis & Triage Scripts — KDN-07
 
 Defensive helper scripts written during the analysis of the trojanized `SodaMusic_x64.exe` (Go SparkRAT variant, SHA-256 `d2aef63a9e98e4d6c42b926300b742f3a5fceec96c902390b33398d424135e92`).
@@ -35,17 +34,3 @@ python3 scripts/hunt_cluster_patterns.py --domain bn.ijnuesd.com --domain nh.nbu
 
 # Validate and export defanged IOCs as CSV
 python3 scripts/validate_iocs.py --export-defanged
-## Sample Output
-
-### `parse_ws_c2.py`
-```text
-[+] URI: /ws (HTTP/1.1)
-[+] Host: bn.ijnuesd.com
-[+] User-Agent: Go-http-client/1.1
-[+] X-Ts (UTC): 2026-12-22 16:25:57 UTC
-[+] Go Client: True
-[+] Header validation:
-    - UUID: OK (len=32, expected=32)
-    - X-Nonce: OK (len=32, expected=32)
-    - Key: OK (len=64, expected=64)
-    - X-Sign: OK (len=64, expected=64)
