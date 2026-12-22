@@ -13,7 +13,7 @@
 **Analyst:** Amirhossein Abbasi — **KDN-07**  
 *Analysis. Reverse Engineering. Research.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amir%20Hossein%20KDN-07-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amir-hossein-kdn)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amir%20Hossein%20KDN--07-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amir-hossein-kdn/)
 [![X / Twitter](https://img.shields.io/badge/X-@KDN07oX-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/KDN07oX)
 [![Root-Me](https://img.shields.io/badge/Root--Me-KDN07-1F2937?style=flat-square&logo=hackthebox&logoColor=white)](#)
 
@@ -535,8 +535,8 @@ threat-intelligence malware-analysis osint ioc sparkrat silverfox dfir threat-hu
 **Amirhossein Abbasi — KDN-07**  
 Cybersecurity Researcher · Reverse Engineering · Malware Analysis · OSINT · Vulnerability Research
 
-[![GitHub](https://img.shields.io/badge/GitHub-KDN--07-181717?style=flat-square&logo=github&logoColor=white)](#)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amir%20Hossein%20KDN--07-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amir-hossein-kdn)
+[![GitHub](https://img.shields.io/badge/GitHub-KDN--07-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/KDN-07)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amir%20Hossein%20KDN--07-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amir-hossein-kdn/)
 [![X](https://img.shields.io/badge/X-@KDN07oX-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/KDN07oX)
 
 *KDN-07 | Analysis. Reverse Engineering. Research.*
