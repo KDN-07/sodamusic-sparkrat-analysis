@@ -59,7 +59,6 @@
 9. [Detection Rules (Sigma, YARA, Suricata)](#9-detection-rules-sigma-yara-suricata)
 10. [Logging, Hunting & Triage Notes](#10-logging-hunting--triage-notes)
 11. [References](#11-references)
-12. [Tags & GitHub Topics](#12-tags--github-topics)
 
 ---
 
