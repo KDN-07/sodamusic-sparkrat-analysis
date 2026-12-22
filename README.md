@@ -85,8 +85,29 @@ By tracing the staging routine and reviewing the extracted loader (`Y2Tg2jr0.exe
 > **Watch out for auto-tags:** MalwareBazaar and LGSRC tag this hash as *SilverFox* / *ValleyRAT*, which is easy to take at face value. After extracting `Y2Tg2jr0.exe` and inspecting the WebSocket handshake (`Go-http-client/1.1`, `UUID`, `Key`, `/ws`), the C2 client clearly matches a **Go SparkRAT fork**, not classic C++ ValleyRAT. Always verify feed labels against the binary and wire protocol.
 
 ---
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dc6f9b7e-2f9d-4898-b1fd-9148c2c935f7" />
+---
 
+## 🧪 Methodology & Lab Setup
+
+This report combines manual static/dynamic inspection with sandbox
+telemetry and open-source pivoting. The table below summarizes where each
+finding came from.
+
+| Layer | Tools / Sources | What Was Done |
+|---|---|---|
+| **Static Analysis** | `PE-bear`, `Detect It Easy`, `strings`, `YARA`, custom Python | PE header/overlay inspection, resource carving, version metadata and AppId comparison against `winget-pkgs`, Imphash/TLSH checks |
+| **Dynamic Analysis** | Isolated sandbox (Hybrid Analysis / Falcon Sandbox), `Procmon`, `Process Hacker` | Process tree, file drops in `C:\Drivers\`, mutex/registry artifacts, firewall `netsh` modifications |
+| **Network / TLS** | TLS/WebSocket capture review, JA3, DoH query logs | Signed WebSocket upgrade (`/ws`), header validation (`X-Auth-Ver`, `X-Ts`, `X-Nonce`, `X-Sign`), DoH MX lookup and CNAME pivot |
+| **OSINT Pivoting** | Passive DNS, MalwareBazaar, CyberFortress, public SparkRAT write-ups | Cluster mapping on `AS201106`, sample overlap and naming pattern analysis |
+| **Detection Engineering** | Sigma, YARA, Suricata | Rule authoring from extracted artifacts, mutexes and C2 handshake characteristics |
+| **Automation / Scripts** | Python 3 (standard library only) | Offline triage helpers under [`scripts/`](./scripts/README.md) |
+
+> [!NOTE]
+> Auto-tags and third-party feeds (e.g., SilverFox / ValleyRAT) were
+> cross-checked against the actual binary behavior and wire protocol before
+> being included in this report.
+
+---
 ## 2. Sample & Static Details
 
 I performed static triage on the PE header, overlay, resources, and version metadata before matching the extracted artifacts against cluster samples.
